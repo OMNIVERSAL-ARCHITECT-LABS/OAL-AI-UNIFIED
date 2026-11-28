@@ -31,3 +31,9 @@ All six contributor editions are now present. Two are transcriptions awaiting th
 - Google Gemini: present as a transcription of Rev 1.1. Gemini has not verified it.
 
 No edition is selected as the sole master. See the [contributor manifest](CONTRIBUTOR-MANIFEST_v0.1.md) for authors, checksums, and status. Related records: [decision and open-question register](../decisions/DECISION-AND-OPEN-QUESTION-REGISTER_v0.1.md).
+
+## Review and reconciliation
+
+- [Reconciliation matrix](RECONCILIATION-MATRIX.md) · Cross-version comparisons, shared IDs, open decisions, and review scope.
+- [ONESTAMP review index](ONESTAMP-REVIEW-INDEX.md) · Topic recognition and decision-specific records.
+- [Markdown review guidance](MARKDOWN-REVIEW-GUIDANCE.md) · Priority documents, originals, and derivative provenance.

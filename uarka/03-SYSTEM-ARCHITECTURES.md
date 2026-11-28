@@ -1,0 +1,23 @@
+# System Architectures
+
+[UARKA research archive](README.md)
+
+- [Claim\_Provenance\_and\_Drift\_Lab\_v0.1.pdf](../reference/c/Claim_Provenance_and_Drift_Lab_v0.1.pdf)
+- [Matrix\_Architecture\_Control\_Flow\_Unified\_Record\_v1.0.pdf](../research/architecture/Matrix_Architecture_Control_Flow_Unified_Record_v1.0.pdf)
+- [OAL\_Control\_Flow\_Matrix\_Lab\_Design\_Note.md](../reference/o/OAL_Control_Flow_Matrix_Lab_Design_Note.md)
+- [OAL\_Control\_Flow\_Through\_Living\_Matrices\_v1.0.pdf](../reference/o/OAL_Control_Flow_Through_Living_Matrices_v1.0.pdf)
+- [PMIL\_Laboratory\_Design\_v1.0.pdf](../reference/p/PMIL_Laboratory_Design_v1.0.pdf)
+- [Enterprise\_Autonomous\_Management\_Architecture\_Framework\_v1.1.pdf](../research/architecture/Enterprise_Autonomous_Management_Architecture_Framework_v1.1.pdf)
+- [foundational-document-environmental-sensing.pdf](../reference/f/foundational-document-environmental-sensing.pdf)
+- [Input\_Treatment\_Protocol\_Addendum (1).pdf](../reference/i/Input_Treatment_Protocol_Addendum%20%281%29.pdf)
+- [Input\_Treatment\_Protocol\_Addendum.md](../reference/i/Input_Treatment_Protocol_Addendum.md)
+- [Input\_Treatment\_Protocol\_Addendum.pdf](../reference/i/Input_Treatment_Protocol_Addendum.pdf)
+- [Neural\_Architecture\_Roadmap\_Research.md](../research/ai/Neural_Architecture_Roadmap_Research.md)
+- [OMNICELLULAR\_M365\_Copilot\_Gen1R\_Remediation\_and\_Forward\_Recommendation\_v2.0.pdf](../research/omnicellular/OMNICELLULAR_M365_Copilot_Gen1R_Remediation_and_Forward_Recommendation_v2.0.pdf)
+- [Omnicellular\_Architecture\_Notes.md](../research/omnicellular/Omnicellular_Architecture_Notes.md)
+- [Omnicellular\_Phase4\_Independent\_Recommendation\_Grok.pdf](../research/omnicellular/Omnicellular_Phase4_Independent_Recommendation_Grok.pdf)
+- [Rendering UX Analysis — Dark Mode Inconsistencies and Browser Behavior.pdf](../reference/r/Rendering%20UX%20Analysis%20%E2%80%94%20Dark%20Mode%20Inconsistencies%20and%20Browser%20Behavior.pdf)
+- [Built\_to\_Last\_Housing\_Energy\_Resilience\_Independent\_Concept.pdf](../reference/b/Built_to_Last_Housing_Energy_Resilience_Independent_Concept.pdf)
+- [Adaptive\_Armor\_SENTRY\_Concept\_Log.pdf](../reference/a/Adaptive_Armor_SENTRY_Concept_Log.pdf)
+- [Tridactyl\_Manipulation\_Systems\_Research\_Design\_Framework\_Claude\_v0.1.pdf](../reference/t/Tridactyl_Manipulation_Systems_Research_Design_Framework_Claude_v0.1.pdf)
+- [Verbal & Thought Architecture Command Palette — Detailed Framework.pdf](../research/architecture/Verbal%20%26%20Thought%20Architecture%20Command%20Palette%20%E2%80%94%20Detailed%20Framework.pdf)

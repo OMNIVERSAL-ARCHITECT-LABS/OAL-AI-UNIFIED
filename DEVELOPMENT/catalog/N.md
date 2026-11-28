@@ -1,0 +1,16 @@
+# Development titles (N)
+
+[Development catalog](../README.md)
+
+- Nathan\_Only\_CrossAnalysis\_v1.0 ([DOCX](../Nathan_Only_CrossAnalysis_v1.0.docx), [PDF](../Nathan_Only_CrossAnalysis_v1.0.pdf))
+- NDIE\_Independent\_Research\_Assessment\_Perplexity\_v0.1 ([DOCX](../NDIE_Independent_Research_Assessment_Perplexity_v0.1.docx), [PDF](../NDIE_Independent_Research_Assessment_Perplexity_v0.1.pdf))
+- NDIE\_Independent\_Research\_Prompt\_v1.0 ([DOCX](../NDIE_Independent_Research_Prompt_v1.0.docx), [MD](../NDIE_Independent_Research_Prompt_v1.0.md), [PDF](../NDIE_Independent_Research_Prompt_v1.0.pdf))
+- NDIE\_Independent\_Research\_Prompt\_v1.1 ([DOCX](../NDIE_Independent_Research_Prompt_v1.1.docx), [MD](../NDIE_Independent_Research_Prompt_v1.1.md), [PDF](../NDIE_Independent_Research_Prompt_v1.1.pdf))
+- Network\_Defense\_Intelligence\_Exercise\_False\_Infrastructure\_AI\_Dossier\_v1.0 ([DOCX](../Network_Defense_Intelligence_Exercise_False_Infrastructure_AI_Dossier_v1.0.docx), [PDF](../Network_Defense_Intelligence_Exercise_False_Infrastructure_AI_Dossier_v1.0.pdf))
+- Network\_Defense\_Intelligence\_Exercise\_False\_Infrastructure\_AI\_v1.0.0 ([DOCX](../Network_Defense_Intelligence_Exercise_False_Infrastructure_AI_v1.0.0.docx), [PDF](../Network_Defense_Intelligence_Exercise_False_Infrastructure_AI_v1.0.0.pdf))
+- Neural Armor Scene ([DOCX](../Neural%20Armor%20Scene.docx))
+- Neural Armor Scene.docx ([PDF](../Neural%20Armor%20Scene.docx.pdf))
+- Neural\_Architecture\_Roadmap\_OMNICELLULAR\_15yr ([DOCX](../Neural_Architecture_Roadmap_OMNICELLULAR_15yr.docx), [PDF](../Neural_Architecture_Roadmap_OMNICELLULAR_15yr.pdf))
+- Neural\_Architecture\_Roadmap\_Research ([MD](../Neural_Architecture_Roadmap_Research.md))
+- Neural\_Architecture\_Roadmap\_Research (1) ([MD](../Neural_Architecture_Roadmap_Research%20%281%29.md))
+- Neural-Architecture-Roadmap-Research ([DOCX](../Neural-Architecture-Roadmap-Research.docx), [PDF](../Neural-Architecture-Roadmap-Research.pdf))

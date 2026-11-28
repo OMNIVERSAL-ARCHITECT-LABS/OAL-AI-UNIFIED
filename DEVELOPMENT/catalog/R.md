@@ -1,0 +1,15 @@
+# Development titles (R)
+
+[Development catalog](../README.md)
+
+- README ([DOCX](../README.docx), [PDF](../README.pdf))
+- recompute\_cairn ([PY](../recompute_cairn.py))
+- Red Team Currency Review ([PDF](../Red%20Team%20Currency%20Review.pdf))
+- Rendering UX Analysis — Dark Mode Inconsistencies and Browser Behavior ([DOCX](../Rendering%20UX%20Analysis%20%E2%80%94%20Dark%20Mode%20Inconsistencies%20and%20Browser%20Behavior.docx), [PDF](../Rendering%20UX%20Analysis%20%E2%80%94%20Dark%20Mode%20Inconsistencies%20and%20Browser%20Behavior.pdf))
+- Rendering\_and\_Theme\_Consistency\_Notes ([DOCX](../Rendering_and_Theme_Consistency_Notes.docx), [PDF](../Rendering_and_Theme_Consistency_Notes.pdf))
+- REQUIREMENTS FOR A HIGH FIDELITY REPRESENTATIONAL SUBSTRATE ([DOCX](../REQUIREMENTS%20FOR%20A%20HIGH%20FIDELITY%20REPRESENTATIONAL%20SUBSTRATE.docx), [PDF](../REQUIREMENTS%20FOR%20A%20HIGH%20FIDELITY%20REPRESENTATIONAL%20SUBSTRATE.pdf))
+- Resilient\_Adaptive\_Housing\_Initiative ([DOCX](../Resilient_Adaptive_Housing_Initiative.docx), [PDF](../Resilient_Adaptive_Housing_Initiative.pdf))
+- Review\_release\_manifest ([JSON](../Review_release_manifest.json))
+- Root\_Level\_Reality\_Simulation\_Research\_Package ([ZIP](../Root_Level_Reality_Simulation_Research_Package.zip))
+- Root\_Level\_Reality\_Simulation\_Structures\_Research\_Framework ([DOCX](../Root_Level_Reality_Simulation_Structures_Research_Framework.docx), [PDF](../Root_Level_Reality_Simulation_Structures_Research_Framework.pdf))
+- Root-Level, Reality, and Simulation Structures ([DOCX](../Root-Level%2C%20Reality%2C%20and%20Simulation%20Structures.docx), [MD](../Root-Level%2C%20Reality%2C%20and%20Simulation%20Structures.md), [PDF](../Root-Level%2C%20Reality%2C%20and%20Simulation%20Structures.pdf))

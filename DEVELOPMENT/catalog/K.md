@@ -2,4 +2,4 @@
 
 [Development catalog](../README.md)
 
-- Kinetic\_Armor\_Concept\_Notes ([DOCX](../Kinetic_Armor_Concept_Notes.docx), [PDF](../Kinetic_Armor_Concept_Notes.pdf))
+- Kinetic\_Armor\_Concept\_Notes ([DOCX](../reference/k/Kinetic_Armor_Concept_Notes.docx), [PDF](../reference/k/Kinetic_Armor_Concept_Notes.pdf))

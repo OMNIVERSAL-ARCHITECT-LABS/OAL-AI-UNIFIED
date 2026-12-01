@@ -17,5 +17,6 @@ Research reports, lab materials, and technical frameworks, grouped by research s
 - [sadl](sadl/) (31 files)
 - [sliap](sliap/) (24 files)
 - [temporal](temporal/) (96 files)
+- [the-mule](the-mule/) (22 research prompt files)
 
 [Repository home](../README.md) · [Alphabetical catalog](../catalog/README.md)

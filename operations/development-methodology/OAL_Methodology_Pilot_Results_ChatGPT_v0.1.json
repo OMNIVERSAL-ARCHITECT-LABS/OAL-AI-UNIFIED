@@ -1,0 +1,122 @@
+{
+  "fixture": "synthetic; no repository changes",
+  "requirements": {
+    "Q01": "Group alternate formats of the selected revision",
+    "Q02": "Use stable IDs, not titles, for distinct artifacts",
+    "Q03": "Never include internal material in the current public index",
+    "Q04": "Do not promote an unapproved revision over an approved one",
+    "Q05": "Flag unknown provenance and withhold affected item",
+    "Q06": "Flag missing links and withhold affected item",
+    "Q07": "Keep rejected records out of current index but retain in history",
+    "Q08": "Do not select a draft-only artifact",
+    "Q09": "Include a valid approved public artifact",
+    "Q10": "Retain source records exactly without mutating inputs"
+  },
+  "core_results": [
+    {
+      "candidate": "A",
+      "tests": {
+        "Q01": false,
+        "Q02": true,
+        "Q03": false,
+        "Q04": false,
+        "Q05": false,
+        "Q06": false,
+        "Q07": false,
+        "Q08": false,
+        "Q09": true,
+        "Q10": true
+      },
+      "current_ids": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "issues": [],
+      "challenge_revision": null
+    },
+    {
+      "candidate": "B",
+      "tests": {
+        "Q01": true,
+        "Q02": true,
+        "Q03": true,
+        "Q04": true,
+        "Q05": true,
+        "Q06": true,
+        "Q07": true,
+        "Q08": true,
+        "Q09": true,
+        "Q10": true
+      },
+      "current_ids": [
+        "A",
+        "B",
+        "H"
+      ],
+      "issues": [
+        "D:1:unknown-source",
+        "E:1:missing-link"
+      ],
+      "challenge_revision": null
+    },
+    {
+      "candidate": "C",
+      "tests": {
+        "Q01": true,
+        "Q02": true,
+        "Q03": true,
+        "Q04": true,
+        "Q05": true,
+        "Q06": true,
+        "Q07": true,
+        "Q08": true,
+        "Q09": true,
+        "Q10": true
+      },
+      "current_ids": [
+        "A",
+        "B",
+        "H"
+      ],
+      "issues": [
+        "D:1:unknown-source",
+        "E:1:missing-link"
+      ],
+      "challenge_revision": null
+    }
+  ],
+  "adversarial_case": {
+    "expected_revision": "10",
+    "results": [
+      {
+        "candidate": "A",
+        "selected": "9",
+        "pass": false
+      },
+      {
+        "candidate": "B",
+        "selected": "9",
+        "pass": false
+      },
+      {
+        "candidate": "C",
+        "selected": "10",
+        "pass": true
+      }
+    ]
+  },
+  "limitations": "Scripted checks authored by same model as candidates; not independent verification or empirical process validation. History is in-memory restricted working data, not public index output. Integer revisions only.",
+  "post_repair_challenge": {
+    "case": "Approved public artifact with blank provenance",
+    "expected": "Withheld from current index and explicitly flagged",
+    "actual_in_current": true,
+    "actual_flagged": false,
+    "pass": false
+  }
+}

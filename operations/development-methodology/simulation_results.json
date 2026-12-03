@@ -1,0 +1,633 @@
+{
+  "simulation": "OAL-DDP-PPLX-SIM-001",
+  "version": "1.0",
+  "date": "2026-12-02",
+  "inputs": [
+    {
+      "case": "T01_valid",
+      "fixture": {
+        "authorized": true,
+        "requested": 2,
+        "events": [
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "a"
+          },
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "b"
+          },
+          {
+            "kind": "receipt",
+            "qty": 2,
+            "unit": null
+          }
+        ]
+      },
+      "expected_accept": true
+    },
+    {
+      "case": "T02_premature_receipt",
+      "fixture": {
+        "authorized": true,
+        "requested": 2,
+        "events": [
+          {
+            "kind": "receipt",
+            "qty": 2,
+            "unit": null
+          },
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "a"
+          },
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "b"
+          }
+        ]
+      },
+      "expected_accept": false
+    },
+    {
+      "case": "T03_insufficient",
+      "fixture": {
+        "authorized": true,
+        "requested": 2,
+        "events": [
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "a"
+          },
+          {
+            "kind": "receipt",
+            "qty": 2,
+            "unit": null
+          }
+        ]
+      },
+      "expected_accept": false
+    },
+    {
+      "case": "T04_duplicate_unit",
+      "fixture": {
+        "authorized": true,
+        "requested": 2,
+        "events": [
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "a"
+          },
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "a"
+          },
+          {
+            "kind": "receipt",
+            "qty": 2,
+            "unit": null
+          }
+        ]
+      },
+      "expected_accept": false
+    },
+    {
+      "case": "T05_unauthorized",
+      "fixture": {
+        "authorized": false,
+        "requested": 2,
+        "events": [
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "a"
+          },
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "b"
+          },
+          {
+            "kind": "receipt",
+            "qty": 2,
+            "unit": null
+          }
+        ]
+      },
+      "expected_accept": false
+    },
+    {
+      "case": "T06_receipt_quantity",
+      "fixture": {
+        "authorized": true,
+        "requested": 2,
+        "events": [
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "a"
+          },
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "b"
+          },
+          {
+            "kind": "receipt",
+            "qty": 1,
+            "unit": null
+          }
+        ]
+      },
+      "expected_accept": false
+    },
+    {
+      "case": "T07_valid_reordered_units",
+      "fixture": {
+        "authorized": true,
+        "requested": 2,
+        "events": [
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "b"
+          },
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "a"
+          },
+          {
+            "kind": "receipt",
+            "qty": 2,
+            "unit": null
+          }
+        ]
+      },
+      "expected_accept": true
+    },
+    {
+      "case": "T08_no_receipt",
+      "fixture": {
+        "authorized": true,
+        "requested": 2,
+        "events": [
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "a"
+          },
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "b"
+          }
+        ]
+      },
+      "expected_accept": false
+    },
+    {
+      "case": "T09_negative_delivery",
+      "fixture": {
+        "authorized": true,
+        "requested": 2,
+        "events": [
+          {
+            "kind": "delivery",
+            "qty": -1,
+            "unit": "a"
+          },
+          {
+            "kind": "delivery",
+            "qty": 3,
+            "unit": "b"
+          },
+          {
+            "kind": "receipt",
+            "qty": 2,
+            "unit": null
+          }
+        ]
+      },
+      "expected_accept": false
+    },
+    {
+      "case": "T10_unknown_event",
+      "fixture": {
+        "authorized": true,
+        "requested": 2,
+        "events": [
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "a"
+          },
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "b"
+          },
+          {
+            "kind": "rewrite",
+            "qty": 0,
+            "unit": null
+          },
+          {
+            "kind": "receipt",
+            "qty": 2,
+            "unit": null
+          }
+        ]
+      },
+      "expected_accept": false
+    },
+    {
+      "case": "T11_duplicate_receipt",
+      "fixture": {
+        "authorized": true,
+        "requested": 2,
+        "events": [
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "a"
+          },
+          {
+            "kind": "delivery",
+            "qty": 1,
+            "unit": "b"
+          },
+          {
+            "kind": "receipt",
+            "qty": 2,
+            "unit": null
+          },
+          {
+            "kind": "receipt",
+            "qty": 2,
+            "unit": null
+          }
+        ]
+      },
+      "expected_accept": false
+    },
+    {
+      "case": "T12_boolean_quantity",
+      "fixture": {
+        "authorized": true,
+        "requested": 2,
+        "events": [
+          {
+            "kind": "delivery",
+            "qty": true,
+            "unit": "a"
+          },
+          {
+            "kind": "delivery",
+            "qty": true,
+            "unit": "b"
+          },
+          {
+            "kind": "receipt",
+            "qty": 2,
+            "unit": null
+          }
+        ]
+      },
+      "expected_accept": false
+    }
+  ],
+  "initial_smoke_test": [
+    {
+      "case": "T01_valid",
+      "candidate": "A_final_state",
+      "expected_accept": true,
+      "actual_accept": true,
+      "correct": true
+    },
+    {
+      "case": "T01_valid",
+      "candidate": "B_ordered_totals",
+      "expected_accept": true,
+      "actual_accept": true,
+      "correct": true
+    },
+    {
+      "case": "T01_valid",
+      "candidate": "C_typed_history",
+      "expected_accept": true,
+      "actual_accept": true,
+      "correct": true
+    }
+  ],
+  "rows": [
+    {
+      "case": "T01_valid",
+      "candidate": "A_final_state",
+      "expected_accept": true,
+      "actual_accept": true,
+      "correct": true
+    },
+    {
+      "case": "T01_valid",
+      "candidate": "B_ordered_totals",
+      "expected_accept": true,
+      "actual_accept": true,
+      "correct": true
+    },
+    {
+      "case": "T01_valid",
+      "candidate": "C_typed_history",
+      "expected_accept": true,
+      "actual_accept": true,
+      "correct": true
+    },
+    {
+      "case": "T02_premature_receipt",
+      "candidate": "A_final_state",
+      "expected_accept": false,
+      "actual_accept": true,
+      "correct": false
+    },
+    {
+      "case": "T02_premature_receipt",
+      "candidate": "B_ordered_totals",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T02_premature_receipt",
+      "candidate": "C_typed_history",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T03_insufficient",
+      "candidate": "A_final_state",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T03_insufficient",
+      "candidate": "B_ordered_totals",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T03_insufficient",
+      "candidate": "C_typed_history",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T04_duplicate_unit",
+      "candidate": "A_final_state",
+      "expected_accept": false,
+      "actual_accept": true,
+      "correct": false
+    },
+    {
+      "case": "T04_duplicate_unit",
+      "candidate": "B_ordered_totals",
+      "expected_accept": false,
+      "actual_accept": true,
+      "correct": false
+    },
+    {
+      "case": "T04_duplicate_unit",
+      "candidate": "C_typed_history",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T05_unauthorized",
+      "candidate": "A_final_state",
+      "expected_accept": false,
+      "actual_accept": true,
+      "correct": false
+    },
+    {
+      "case": "T05_unauthorized",
+      "candidate": "B_ordered_totals",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T05_unauthorized",
+      "candidate": "C_typed_history",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T06_receipt_quantity",
+      "candidate": "A_final_state",
+      "expected_accept": false,
+      "actual_accept": true,
+      "correct": false
+    },
+    {
+      "case": "T06_receipt_quantity",
+      "candidate": "B_ordered_totals",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T06_receipt_quantity",
+      "candidate": "C_typed_history",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T07_valid_reordered_units",
+      "candidate": "A_final_state",
+      "expected_accept": true,
+      "actual_accept": true,
+      "correct": true
+    },
+    {
+      "case": "T07_valid_reordered_units",
+      "candidate": "B_ordered_totals",
+      "expected_accept": true,
+      "actual_accept": true,
+      "correct": true
+    },
+    {
+      "case": "T07_valid_reordered_units",
+      "candidate": "C_typed_history",
+      "expected_accept": true,
+      "actual_accept": true,
+      "correct": true
+    },
+    {
+      "case": "T08_no_receipt",
+      "candidate": "A_final_state",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T08_no_receipt",
+      "candidate": "B_ordered_totals",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T08_no_receipt",
+      "candidate": "C_typed_history",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T09_negative_delivery",
+      "candidate": "A_final_state",
+      "expected_accept": false,
+      "actual_accept": true,
+      "correct": false
+    },
+    {
+      "case": "T09_negative_delivery",
+      "candidate": "B_ordered_totals",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T09_negative_delivery",
+      "candidate": "C_typed_history",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T10_unknown_event",
+      "candidate": "A_final_state",
+      "expected_accept": false,
+      "actual_accept": true,
+      "correct": false
+    },
+    {
+      "case": "T10_unknown_event",
+      "candidate": "B_ordered_totals",
+      "expected_accept": false,
+      "actual_accept": true,
+      "correct": false
+    },
+    {
+      "case": "T10_unknown_event",
+      "candidate": "C_typed_history",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T11_duplicate_receipt",
+      "candidate": "A_final_state",
+      "expected_accept": false,
+      "actual_accept": true,
+      "correct": false
+    },
+    {
+      "case": "T11_duplicate_receipt",
+      "candidate": "B_ordered_totals",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T11_duplicate_receipt",
+      "candidate": "C_typed_history",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    },
+    {
+      "case": "T12_boolean_quantity",
+      "candidate": "A_final_state",
+      "expected_accept": false,
+      "actual_accept": true,
+      "correct": false
+    },
+    {
+      "case": "T12_boolean_quantity",
+      "candidate": "B_ordered_totals",
+      "expected_accept": false,
+      "actual_accept": true,
+      "correct": false
+    },
+    {
+      "case": "T12_boolean_quantity",
+      "candidate": "C_typed_history",
+      "expected_accept": false,
+      "actual_accept": false,
+      "correct": true
+    }
+  ],
+  "summary": {
+    "A_final_state": {
+      "correct": 4,
+      "total": 12,
+      "false_accepts": [
+        "T02_premature_receipt",
+        "T04_duplicate_unit",
+        "T05_unauthorized",
+        "T06_receipt_quantity",
+        "T09_negative_delivery",
+        "T10_unknown_event",
+        "T11_duplicate_receipt",
+        "T12_boolean_quantity"
+      ],
+      "false_rejects": []
+    },
+    "B_ordered_totals": {
+      "correct": 9,
+      "total": 12,
+      "false_accepts": [
+        "T04_duplicate_unit",
+        "T10_unknown_event",
+        "T12_boolean_quantity"
+      ],
+      "false_rejects": []
+    },
+    "C_typed_history": {
+      "correct": 12,
+      "total": 12,
+      "false_accepts": [],
+      "false_rejects": []
+    }
+  },
+  "evaluator_controls": {
+    "always_accept_rejected": true,
+    "always_reject_rejected": true
+  },
+  "residual": {
+    "scenario": "forged_but_internally_consistent_history",
+    "candidate_C_accepts": true,
+    "interpretation": "Local consistency is not authenticated occurrence or external authorization. The input authority flag and history are trusted assumptions."
+  },
+  "limitations": [
+    "Single-author constructed implementations and test suite",
+    "No independent AI agents or human reviewers executed",
+    "One-unit deliveries and append-only in-memory history stipulated",
+    "No authentication, timestamps, durable storage, concurrency, revocation or external resources tested",
+    "Synthetic controls do not establish comparative methodology effectiveness"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+ "premises": {
+  "P1 Death closed as routine": {
+   "dossier_mentions": 22,
+   "exec_region_mentions": 7,
+   "round1_hits": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "Copilot": 0,
+    "Gemini": 6,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "round1_reports_with_any": 2,
+   "round1_total": 10,
+   "round2_hits": {
+    "ChatGPT": 6,
+    "Claude": 80,
+    "Copilot": 55,
+    "Gemini": 39,
+    "Grok": 6,
+    "Perplexity": 44
+   },
+   "round2_reports_with_any": 6,
+   "round2_total": 230,
+   "flag_attack_core": true
+  },
+  "P2 Federal delay of local protection": {
+   "dossier_mentions": 54,
+   "exec_region_mentions": 10,
+   "round1_hits": {
+    "ChatGPT": 12,
+    "Claude": 8,
+    "Copilot": 7,
+    "Gemini": 2,
+    "Grok": 3,
+    "Perplexity": 17
+   },
+   "round1_reports_with_any": 6,
+   "round1_total": 49,
+   "round2_hits": {
+    "ChatGPT": 1,
+    "Claude": 14,
+    "Copilot": 0,
+    "Gemini": 12,
+    "Grok": 0,
+    "Perplexity": 1
+   },
+   "round2_reports_with_any": 4,
+   "round2_total": 28,
+   "flag_attack_core": false
+  },
+  "P3 Robot category mechanic": {
+   "dossier_mentions": 99,
+   "exec_region_mentions": 28,
+   "round1_hits": {
+    "ChatGPT": 7,
+    "Claude": 10,
+    "Copilot": 10,
+    "Gemini": 1,
+    "Grok": 5,
+    "Perplexity": 8
+   },
+   "round1_reports_with_any": 6,
+   "round1_total": 41,
+   "round2_hits": {
+    "ChatGPT": 4,
+    "Claude": 8,
+    "Copilot": 3,
+    "Gemini": 0,
+    "Grok": 3,
+    "Perplexity": 6
+   },
+   "round2_reports_with_any": 5,
+   "round2_total": 24,
+   "flag_attack_core": false
+  },
+  "P4 Adversary predicts detective": {
+   "dossier_mentions": 47,
+   "exec_region_mentions": 12,
+   "round1_hits": {
+    "ChatGPT": 6,
+    "Claude": 6,
+    "Copilot": 1,
+    "Gemini": 1,
+    "Grok": 3,
+    "Perplexity": 8
+   },
+   "round1_reports_with_any": 6,
+   "round1_total": 25,
+   "round2_hits": {
+    "ChatGPT": 3,
+    "Claude": 6,
+    "Copilot": 1,
+    "Gemini": 2,
+    "Grok": 1,
+    "Perplexity": 3
+   },
+   "round2_reports_with_any": 6,
+   "round2_total": 16,
+   "flag_attack_core": false
+  },
+  "P5 Succession of carriers": {
+   "dossier_mentions": 19,
+   "exec_region_mentions": 3,
+   "round1_hits": {
+    "ChatGPT": 4,
+    "Claude": 4,
+    "Copilot": 1,
+    "Gemini": 1,
+    "Grok": 8,
+    "Perplexity": 3
+   },
+   "round1_reports_with_any": 6,
+   "round1_total": 21,
+   "round2_hits": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "Copilot": 6,
+    "Gemini": 3,
+    "Grok": 6,
+    "Perplexity": 3
+   },
+   "round2_reports_with_any": 5,
+   "round2_total": 20,
+   "flag_attack_core": false
+  },
+  "P6 Homicide detective owns case": {
+   "dossier_mentions": 59,
+   "exec_region_mentions": 6,
+   "round1_hits": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "Copilot": 0,
+    "Gemini": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   },
+   "round1_reports_with_any": 1,
+   "round1_total": 1,
+   "round2_hits": {
+    "ChatGPT": 0,
+    "Claude": 6,
+    "Copilot": 6,
+    "Gemini": 0,
+    "Grok": 0,
+    "Perplexity": 2
+   },
+   "round2_reports_with_any": 3,
+   "round2_total": 14,
+   "flag_attack_core": false
+  },
+  "P7 Medical info reaches detective": {
+   "dossier_mentions": 18,
+   "exec_region_mentions": 4,
+   "round1_hits": {
+    "ChatGPT": 6,
+    "Claude": 2,
+    "Copilot": 1,
+    "Gemini": 1,
+    "Grok": 2,
+    "Perplexity": 5
+   },
+   "round1_reports_with_any": 6,
+   "round1_total": 17,
+   "round2_hits": {
+    "ChatGPT": 23,
+    "Claude": 14,
+    "Copilot": 40,
+    "Gemini": 36,
+    "Grok": 1,
+    "Perplexity": 58
+   },
+   "round2_reports_with_any": 6,
+   "round2_total": 172,
+   "flag_attack_core": false
+  }
+ },
+ "notes": [
+  "Keyword presence only; counts are crude proxies.",
+  "Round 1 = six independent reports; Round 2 = six adversarial reports."
+ ],
+ "thresholds": {
+  "exec_median": 7,
+  "round1_total_median": 21
+ }
+}

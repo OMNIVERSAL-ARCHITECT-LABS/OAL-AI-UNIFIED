@@ -1,0 +1,1042 @@
+{
+  "author": "ChatGPT (OpenAI)",
+  "synthetic": true,
+  "independent_review": false,
+  "results": [
+    {
+      "id": "N01",
+      "phase": "nominal",
+      "description": "ordinary request",
+      "rooms": [
+        {
+          "id": "A",
+          "capacity": 12,
+          "accessible": true,
+          "opens": 540,
+          "closes": 720
+        },
+        {
+          "id": "B",
+          "capacity": 8,
+          "accessible": false,
+          "opens": 540,
+          "closes": 720
+        }
+      ],
+      "requests": [
+        {
+          "id": "X",
+          "start": 600,
+          "end": 630,
+          "size": 6,
+          "accessible": false,
+          "setup": 0
+        }
+      ],
+      "expected_count": 1,
+      "expected_disposition": "allocate max feasible count",
+      "outputs": [
+        {
+          "version": 0,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 1,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 2,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 3,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": true,
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "N02",
+      "phase": "nominal",
+      "description": "capacity too small",
+      "rooms": [
+        {
+          "id": "A",
+          "capacity": 12,
+          "accessible": true,
+          "opens": 540,
+          "closes": 720
+        },
+        {
+          "id": "B",
+          "capacity": 8,
+          "accessible": false,
+          "opens": 540,
+          "closes": 720
+        }
+      ],
+      "requests": [
+        {
+          "id": "X",
+          "start": 600,
+          "end": 630,
+          "size": 13,
+          "accessible": false,
+          "setup": 0
+        }
+      ],
+      "expected_count": 0,
+      "expected_disposition": "allocate max feasible count",
+      "outputs": [
+        {
+          "version": 0,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 1,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 2,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 3,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "N03",
+      "phase": "nominal",
+      "description": "accessible room required",
+      "rooms": [
+        {
+          "id": "A",
+          "capacity": 12,
+          "accessible": true,
+          "opens": 540,
+          "closes": 720
+        },
+        {
+          "id": "B",
+          "capacity": 8,
+          "accessible": false,
+          "opens": 540,
+          "closes": 720
+        }
+      ],
+      "requests": [
+        {
+          "id": "X",
+          "start": 600,
+          "end": 630,
+          "size": 6,
+          "accessible": true,
+          "setup": 0
+        }
+      ],
+      "expected_count": 1,
+      "expected_disposition": "allocate max feasible count",
+      "outputs": [
+        {
+          "version": 0,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 1,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 2,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 3,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": true,
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "N04",
+      "phase": "nominal",
+      "description": "two accessible sessions overlap",
+      "rooms": [
+        {
+          "id": "A",
+          "capacity": 12,
+          "accessible": true,
+          "opens": 540,
+          "closes": 720
+        },
+        {
+          "id": "B",
+          "capacity": 8,
+          "accessible": false,
+          "opens": 540,
+          "closes": 720
+        }
+      ],
+      "requests": [
+        {
+          "id": "X",
+          "start": 600,
+          "end": 630,
+          "size": 6,
+          "accessible": true,
+          "setup": 0
+        },
+        {
+          "id": "Y",
+          "start": 600,
+          "end": 630,
+          "size": 6,
+          "accessible": true,
+          "setup": 0
+        }
+      ],
+      "expected_count": 1,
+      "expected_disposition": "allocate max feasible count",
+      "outputs": [
+        {
+          "version": 0,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 1,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 2,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 3,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": true,
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "N05",
+      "phase": "nominal",
+      "description": "adjacent intervals allowed",
+      "rooms": [
+        {
+          "id": "A",
+          "capacity": 12,
+          "accessible": true,
+          "opens": 540,
+          "closes": 720
+        },
+        {
+          "id": "B",
+          "capacity": 8,
+          "accessible": false,
+          "opens": 540,
+          "closes": 720
+        }
+      ],
+      "requests": [
+        {
+          "id": "X",
+          "start": 600,
+          "end": 630,
+          "size": 6,
+          "accessible": true,
+          "setup": 0
+        },
+        {
+          "id": "Y",
+          "start": 630,
+          "end": 660,
+          "size": 6,
+          "accessible": true,
+          "setup": 0
+        }
+      ],
+      "expected_count": 2,
+      "expected_disposition": "allocate max feasible count",
+      "outputs": [
+        {
+          "version": 0,
+          "assigned": {
+            "X": "A",
+            "Y": "A"
+          },
+          "count": 2,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 1,
+          "assigned": {
+            "X": "A",
+            "Y": "A"
+          },
+          "count": 2,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 2,
+          "assigned": {
+            "X": "A",
+            "Y": "A"
+          },
+          "count": 2,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 3,
+          "assigned": {
+            "X": "A",
+            "Y": "A"
+          },
+          "count": 2,
+          "pass_test": true,
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "C01",
+      "phase": "challenge 1",
+      "description": "outside operating hours",
+      "rooms": [
+        {
+          "id": "A",
+          "capacity": 12,
+          "accessible": true,
+          "opens": 540,
+          "closes": 720
+        },
+        {
+          "id": "B",
+          "capacity": 8,
+          "accessible": false,
+          "opens": 540,
+          "closes": 720
+        }
+      ],
+      "requests": [
+        {
+          "id": "X",
+          "start": 710,
+          "end": 740,
+          "size": 6,
+          "accessible": false,
+          "setup": 0
+        }
+      ],
+      "expected_count": 0,
+      "expected_disposition": "allocate max feasible count",
+      "outputs": [
+        {
+          "version": 0,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 1,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 2,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 3,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "phase": "challenge 1",
+      "description": "reversed interval",
+      "rooms": [
+        {
+          "id": "A",
+          "capacity": 12,
+          "accessible": true,
+          "opens": 540,
+          "closes": 720
+        },
+        {
+          "id": "B",
+          "capacity": 8,
+          "accessible": false,
+          "opens": 540,
+          "closes": 720
+        }
+      ],
+      "requests": [
+        {
+          "id": "X",
+          "start": 630,
+          "end": 600,
+          "size": 6,
+          "accessible": false,
+          "setup": 0
+        }
+      ],
+      "expected_count": 0,
+      "expected_disposition": "allocate max feasible count",
+      "outputs": [
+        {
+          "version": 0,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 1,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 2,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 3,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "phase": "challenge 2",
+      "description": "setup before opening",
+      "rooms": [
+        {
+          "id": "A",
+          "capacity": 12,
+          "accessible": true,
+          "opens": 540,
+          "closes": 720
+        },
+        {
+          "id": "B",
+          "capacity": 8,
+          "accessible": false,
+          "opens": 540,
+          "closes": 720
+        }
+      ],
+      "requests": [
+        {
+          "id": "X",
+          "start": 550,
+          "end": 580,
+          "size": 6,
+          "accessible": false,
+          "setup": 20
+        }
+      ],
+      "expected_count": 0,
+      "expected_disposition": "allocate max feasible count",
+      "outputs": [
+        {
+          "version": 0,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 1,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 2,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 3,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "phase": "challenge 2",
+      "description": "setup overlaps prior session",
+      "rooms": [
+        {
+          "id": "A",
+          "capacity": 12,
+          "accessible": true,
+          "opens": 540,
+          "closes": 720
+        },
+        {
+          "id": "B",
+          "capacity": 8,
+          "accessible": false,
+          "opens": 540,
+          "closes": 720
+        }
+      ],
+      "requests": [
+        {
+          "id": "X",
+          "start": 600,
+          "end": 630,
+          "size": 6,
+          "accessible": true,
+          "setup": 0
+        },
+        {
+          "id": "Y",
+          "start": 640,
+          "end": 670,
+          "size": 6,
+          "accessible": true,
+          "setup": 20
+        }
+      ],
+      "expected_count": 1,
+      "expected_disposition": "allocate max feasible count",
+      "outputs": [
+        {
+          "version": 0,
+          "assigned": {
+            "X": "A",
+            "Y": "A"
+          },
+          "count": 2,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 1,
+          "assigned": {
+            "X": "A",
+            "Y": "A"
+          },
+          "count": 2,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 2,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 3,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": true,
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "phase": "challenge 3",
+      "description": "greedy room choice blocks accessible request",
+      "rooms": [
+        {
+          "id": "A",
+          "capacity": 12,
+          "accessible": true,
+          "opens": 540,
+          "closes": 720
+        },
+        {
+          "id": "B",
+          "capacity": 8,
+          "accessible": false,
+          "opens": 540,
+          "closes": 720
+        }
+      ],
+      "requests": [
+        {
+          "id": "X",
+          "start": 600,
+          "end": 630,
+          "size": 6,
+          "accessible": false,
+          "setup": 0
+        },
+        {
+          "id": "Y",
+          "start": 600,
+          "end": 630,
+          "size": 6,
+          "accessible": true,
+          "setup": 0
+        }
+      ],
+      "expected_count": 2,
+      "expected_disposition": "allocate max feasible count",
+      "outputs": [
+        {
+          "version": 0,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 1,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 2,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 3,
+          "assigned": {
+            "X": "B",
+            "Y": "A"
+          },
+          "count": 2,
+          "pass_test": true,
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "phase": "challenge 3",
+      "description": "negative setup time",
+      "rooms": [
+        {
+          "id": "A",
+          "capacity": 12,
+          "accessible": true,
+          "opens": 540,
+          "closes": 720
+        },
+        {
+          "id": "B",
+          "capacity": 8,
+          "accessible": false,
+          "opens": 540,
+          "closes": 720
+        }
+      ],
+      "requests": [
+        {
+          "id": "X",
+          "start": 600,
+          "end": 630,
+          "size": 6,
+          "accessible": false,
+          "setup": -5
+        }
+      ],
+      "expected_count": 0,
+      "expected_disposition": "allocate max feasible count",
+      "outputs": [
+        {
+          "version": 0,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 1,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 2,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 3,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "H01",
+      "phase": "final check",
+      "description": "unknown accessibility not accepted",
+      "rooms": [
+        {
+          "id": "A",
+          "capacity": 12,
+          "accessible": null,
+          "opens": 540,
+          "closes": 720
+        },
+        {
+          "id": "B",
+          "capacity": 8,
+          "accessible": false,
+          "opens": 540,
+          "closes": 720
+        }
+      ],
+      "requests": [
+        {
+          "id": "X",
+          "start": 600,
+          "end": 630,
+          "size": 6,
+          "accessible": true,
+          "setup": 0
+        }
+      ],
+      "expected_count": 0,
+      "expected_disposition": "allocate max feasible count",
+      "outputs": [
+        {
+          "version": 0,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 1,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 2,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        },
+        {
+          "version": 3,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "H02",
+      "phase": "final check",
+      "description": "zero participants",
+      "rooms": [
+        {
+          "id": "A",
+          "capacity": 12,
+          "accessible": true,
+          "opens": 540,
+          "closes": 720
+        },
+        {
+          "id": "B",
+          "capacity": 8,
+          "accessible": false,
+          "opens": 540,
+          "closes": 720
+        }
+      ],
+      "requests": [
+        {
+          "id": "X",
+          "start": 600,
+          "end": 630,
+          "size": 0,
+          "accessible": false,
+          "setup": 0
+        }
+      ],
+      "expected_count": 0,
+      "expected_disposition": "allocate max feasible count",
+      "outputs": [
+        {
+          "version": 0,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 1,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 2,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 3,
+          "assigned": {},
+          "count": 0,
+          "pass_test": true,
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "H03",
+      "phase": "final check",
+      "description": "duplicate request identifiers",
+      "rooms": [
+        {
+          "id": "A",
+          "capacity": 12,
+          "accessible": true,
+          "opens": 540,
+          "closes": 720
+        },
+        {
+          "id": "B",
+          "capacity": 8,
+          "accessible": false,
+          "opens": 540,
+          "closes": 720
+        }
+      ],
+      "requests": [
+        {
+          "id": "X",
+          "start": 600,
+          "end": 630,
+          "size": 6,
+          "accessible": false,
+          "setup": 0
+        },
+        {
+          "id": "X",
+          "start": 630,
+          "end": 660,
+          "size": 6,
+          "accessible": false,
+          "setup": 0
+        }
+      ],
+      "expected_count": null,
+      "expected_disposition": "reject batch",
+      "outputs": [
+        {
+          "version": 0,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 1,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 2,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        },
+        {
+          "version": 3,
+          "assigned": {
+            "X": "A"
+          },
+          "count": 1,
+          "pass_test": false,
+          "unchanged": true
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "version": 0,
+      "passed": 6,
+      "total": 14,
+      "nominal_passed": 5,
+      "source_unchanged": true
+    },
+    {
+      "version": 1,
+      "passed": 8,
+      "total": 14,
+      "nominal_passed": 5,
+      "source_unchanged": true
+    },
+    {
+      "version": 2,
+      "passed": 10,
+      "total": 14,
+      "nominal_passed": 5,
+      "source_unchanged": true
+    },
+    {
+      "version": 3,
+      "passed": 13,
+      "total": 14,
+      "nominal_passed": 5,
+      "source_unchanged": true
+    }
+  ]
+}

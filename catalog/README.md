@@ -1,6 +1,6 @@
 # Repository catalog
 
-Browse 844 titles covering 1,549 files. Matching titles appear together with links to each available format.
+Browse 844 titles covering 1,549 files. Matching titles appear together with links to each available format. The totals and alphabetical indexes reflect the earlier catalog snapshot; newly linked workspaces may not yet be included in those counts.
 
 ## Research
 
@@ -32,6 +32,7 @@ Browse 844 titles covering 1,549 files. Matching titles appear together with lin
 - [changelogs](../operations/changelogs) (51)
 - [collaboration](../operations/collaboration) (39)
 - [decisions](../operations/decisions) (11)
+- [development-methodology](../operations/development-methodology/README.md) (25; current workspace index)
 - [documentation](../operations/documentation) (32)
 - [governance](../operations/governance) (57)
 

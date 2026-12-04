@@ -16,6 +16,7 @@ Research reports, lab materials, and technical frameworks, grouped by research s
 - [psif](psif/) (14 files)
 - [sadl](sadl/) (31 files)
 - [sliap](sliap/) (24 files)
+- [snowbound-mystery](snowbound-mystery/) — Collaborative narrative research, worldbuilding, weather mechanics, character development, and adversarial analysis.
 - [temporal](temporal/) (96 files)
 - [the-mule](the-mule/) (22 research prompt files)
 

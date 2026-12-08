@@ -3,6 +3,7 @@
 [Repository catalog](README.md)
 
 - Dark\_Mode\_Web\_Rendering\_Study\_Record ([DOCX](../reference/d/Dark_Mode_Web_Rendering_Study_Record.docx), [PDF](../reference/d/Dark_Mode_Web_Rendering_Study_Record.pdf))
+- DECISION-AND-OPEN-QUESTION-REGISTER\_v0.1 ([MD](../operations/decisions/DECISION-AND-OPEN-QUESTION-REGISTER_v0.1.md))
 - Declaration\_of\_Canonical\_Terminology ([PDF](../reference/d/Declaration_of_Canonical_Terminology.pdf))
 - Declaration\_of\_Canonical\_Terminology\_V2 ([PDF](../reference/d/Declaration_of_Canonical_Terminology_V2.pdf))
 - DecompressionRoom\_v1.1\_MasterDoc ([DOCX](../reference/d/DecompressionRoom_v1.1_MasterDoc.docx))
@@ -26,6 +27,9 @@
 - DOCUMENT\_771-ALPHA ([DOCX](../reference/d/DOCUMENT_771-ALPHA.docx), [HTML](../reference/d/DOCUMENT_771-ALPHA.html), [PDF](../reference/d/DOCUMENT_771-ALPHA.pdf))
 - DOCUMENT\_771-ALPHA\_TECP\_v1 ([PDF](../reference/d/DOCUMENT_771-ALPHA_TECP_v1.pdf))
 - DOCUMENTATION STANDARD PROMPT ([DOCX](../operations/documentation/DOCUMENTATION%20STANDARD%20PROMPT.docx), [PDF](../operations/documentation/DOCUMENTATION%20STANDARD%20PROMPT.pdf))
+- Download Microsoft Copilot Snowbound Mystery Research Prompt v1.0 Rev1 - DOCX ([DOCX](../research/snowbound-mystery/Download%20Microsoft%20Copilot%20Snowbound%20Mystery%20Research%20Prompt%20v1.0%20Rev1%20-%20DOCX.docx))
+- Download Microsoft Copilot Snowbound Mystery Research Prompt v1.0 Rev1 - PDF ([PDF](../research/snowbound-mystery/Download%20Microsoft%20Copilot%20Snowbound%20Mystery%20Research%20Prompt%20v1.0%20Rev1%20-%20PDF.pdf))
+- Download The Mule Independent Research Report - Microsoft 365 Copilot v1.0 ([DOCX](../research/the-mule/Download%20The%20Mule%20Independent%20Research%20Report%20-%20Microsoft%20365%20Copilot%20v1.0.docx), [PDF](../research/the-mule/Download%20The%20Mule%20Independent%20Research%20Report%20-%20Microsoft%20365%20Copilot%20v1.0.pdf))
 - dual\_documentation\_strategy ([DOCX](../operations/documentation/dual_documentation_strategy.docx), [MD](../operations/documentation/dual_documentation_strategy.md), [PDF](../operations/documentation/dual_documentation_strategy.pdf))
 - Dual-AI Meta-Exercise Report ([DOCX](../reference/d/Dual-AI%20Meta-Exercise%20Report.docx), [PDF](../reference/d/Dual-AI%20Meta-Exercise%20Report.pdf))
 - Dual-Documentation-Strategy ([DOCX](../operations/documentation/Dual-Documentation-Strategy.docx), [PDF](../operations/documentation/Dual-Documentation-Strategy.pdf))

@@ -1,6 +1,8 @@
 # Repository catalog
 
-Browse 970 titles covering 1,749 files. Matching titles appear together with links to each available format. The totals, folder counts, and alphabetical indexes reflect the repository as of December 7, 2026 (commit 8bbc89c). README files and the separately indexed UARKA research archive are not counted in the alphabetical catalog.
+Browse 970 titles covering 1,749 files. Matching titles appear together with links to each available format. The totals, folder counts, and alphabetical indexes reflect the repository as of December 7, 2026 (commit 8bbc89c).
+
+**How the numbers relate.** Folder counts below include each folder's README files. The alphabetical catalog totals exclude README files, the catalog's own pages, and the separately indexed UARKA archive. The repository holds 1,804 tracked files: 1,749 cataloged files, 25 catalog pages and README, 20 UARKA files, and 10 other README files. A title is a group of files that share a filename stem across formats, not a verified count of distinct underlying works.
 
 ## Research
 

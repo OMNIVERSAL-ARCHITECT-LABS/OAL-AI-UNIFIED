@@ -1,9 +1,12 @@
 # Repository catalog
 
-Browse 844 titles covering 1,549 files. Matching titles appear together with links to each available format. The totals and alphabetical indexes reflect the earlier catalog snapshot; newly linked workspaces may not yet be included in those counts.
+Browse 970 titles covering 1,749 files. Matching titles appear together with links to each available format. The totals, folder counts, and alphabetical indexes reflect the repository as of December 7, 2026 (commit 8bbc89c).
+
+**How the numbers relate.** Folder counts below include each folder's README files. The alphabetical catalog totals exclude README files, the catalog's own pages, and the separately indexed UARKA archive. The repository holds 1,804 tracked files: 1,749 cataloged files, 25 catalog pages and README, 20 UARKA files, and 10 other README files. A title is a group of files that share a filename stem across formats, not a verified count of distinct underlying works.
 
 ## Research
 
+- [1PD-and-Minus1PD](../research/1PD-and-Minus1PD) (68)
 - [accessibility](../research/accessibility) (8)
 - [ai](../research/ai) (63)
 - [architecture](../research/architecture) (63)
@@ -18,7 +21,9 @@ Browse 844 titles covering 1,549 files. Matching titles appear together with lin
 - [psif](../research/psif) (14)
 - [sadl](../research/sadl) (31)
 - [sliap](../research/sliap) (24)
+- [snowbound-mystery](../research/snowbound-mystery) (43)
 - [temporal](../research/temporal) (96)
+- [the-mule](../research/the-mule) (53)
 
 ## Projects
 
@@ -29,12 +34,12 @@ Browse 844 titles covering 1,549 files. Matching titles appear together with lin
 
 ## Project operations
 
-- [changelogs](../operations/changelogs) (51)
+- [changelogs](../operations/changelogs) (64)
 - [collaboration](../operations/collaboration) (39)
-- [decisions](../operations/decisions) (11)
+- [decisions](../operations/decisions) (12)
 - [development-methodology](../operations/development-methodology/README.md) (25; current workspace index)
 - [documentation](../operations/documentation) (32)
-- [governance](../operations/governance) (57)
+- [governance](../operations/governance) (58)
 
 ## Reference
 
@@ -52,7 +57,7 @@ Browse 844 titles covering 1,549 files. Matching titles appear together with lin
 - [l](../reference/l) (2)
 - [m](../reference/m) (11)
 - [n](../reference/n) (6)
-- [o](../reference/o) (219)
+- [o](../reference/o) (220)
 - [p](../reference/p) (49)
 - [q](../reference/q) (10)
 - [r](../reference/r) (8)

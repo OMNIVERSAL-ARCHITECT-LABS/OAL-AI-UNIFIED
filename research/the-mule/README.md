@@ -35,4 +35,8 @@ The following 22 source files were moved without changing their contents or file
 - [Scenario concept dossier (DOCX)](../../reference/t/The_Mule_Scenario_Concept_Dossier_v1.0.docx)
 - [Research directory](../README.md)
 
+## Development notes
+
+- [Incomplete Timelines and the Limits of Reconstruction (Perplexity v1.0)](the_mule_incomplete_timelines_and_limits_of_reconstruction_perplexity_v1_0.md) — proposed narrative principle of incomplete reconstruction (not canon)
+
 Future approved research prompts, independent reports, and reconciliation records may be organized here in separate subfolders as the project grows. Preserve author attribution and version history.

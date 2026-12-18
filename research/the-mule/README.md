@@ -39,4 +39,14 @@ The following 22 source files were moved without changing their contents or file
 
 - [Incomplete Timelines and the Limits of Reconstruction (Perplexity v1.0)](the_mule_incomplete_timelines_and_limits_of_reconstruction_perplexity_v1_0.md) — proposed narrative principle of incomplete reconstruction (not canon)
 
+The following December 18, 2026, contributions are independently attributed, preliminary narrative-development records for the same incomplete-reconstruction topic. Archival preservation does not constitute canon adoption, authorize research execution, or merge *The Mule* with *Walls and Portals*.
+
+- [Epistemic Boundaries and Temporal Reconstruction (Microsoft Copilot v1.0)](the_mule_epistemic_boundaries_and_temporal_reconstruction_copilot_v1_0.md) — complete supplied response; uncertainty categories, differing AI conclusions, and responsibility under uncertainty.
+- [Reconstruction Bias, Domain Opacity, and Operational Urgency (Google Gemini v1.0)](the_mule_reconstruction_bias_and_domain_opacity_gemini_v1_0.md) — proposed interpolation trap, boundary artifacts, and cost of waiting.
+- Claim Drift, Closure Pressure, and How the Reconstruction Notes Fit Together (Claude v1.0) — claim-status drift, institutional pressure, and provenance; [Markdown](the_mule_claim_drift_and_closure_pressure_claude_v1_0.md), [PDF](the_mule_claim_drift_and_closure_pressure_claude_v1_0.pdf), [DOCX](the_mule_claim_drift_and_closure_pressure_claude_v1_0.docx).
+- [Evidentiary Lineage, Partial Order, and Decisions Under Uncertainty (ChatGPT v1.0)](the_mule_evidentiary_lineage_and_partial_order_chatgpt_v1_0.md) — partial ordering, independent corroboration, stable/contingent conclusions, and evolving disclosure.
+- [Collaboration Review Responses (Grok and Google Gemini v1.0)](the_mule_collaboration_review_responses_grok_gemini_v1_0.md) — supplied review responses and Grok's indexing recommendation; Gemini's proposed document is preserved separately above.
+
+Related thematic reference: [Walls and Portals v1.0](../walls-and-portals/walls_and_portals_v1_0.md). The relationship is provisional; the original archive remains unchanged.
+
 Future approved research prompts, independent reports, and reconciliation records may be organized here in separate subfolders as the project grows. Preserve author attribution and version history.
